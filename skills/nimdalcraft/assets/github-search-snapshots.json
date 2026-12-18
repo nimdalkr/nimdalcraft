@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T05:47:35+00:00",
+  "generated_at": "2026-12-18T05:16:41+00:00",
   "source": "github-search-api",
   "query_count": 21,
   "item_count": 168,
   "queries": {
     "Next.js SaaS starter": {
-      "fetched_at": "2026-12-17T05:47:35+00:00",
+      "fetched_at": "2026-12-18T05:16:41+00:00",
       "items": [
         {
           "id": 854894542,
@@ -22,9 +22,9 @@
             "stripe"
           ],
           "pushed_at": "2025-12-11T22:35:37Z",
-          "updated_at": "2026-12-17T04:36:24Z",
-          "stargazers_count": 16298,
-          "forks_count": 2766,
+          "updated_at": "2026-12-17T18:52:43Z",
+          "stargazers_count": 16299,
+          "forks_count": 2767,
           "open_issues_count": 59,
           "license": {
             "spdx_id": "MIT"
@@ -61,8 +61,8 @@
             "typescript"
           ],
           "pushed_at": "2026-12-01T14:10:16Z",
-          "updated_at": "2026-12-17T00:49:29Z",
-          "stargazers_count": 7506,
+          "updated_at": "2026-12-17T09:27:36Z",
+          "stargazers_count": 7505,
           "forks_count": 1331,
           "open_issues_count": 3,
           "license": {
@@ -97,8 +97,8 @@
             "typescript"
           ],
           "pushed_at": "2026-07-20T08:15:05Z",
-          "updated_at": "2026-12-13T19:23:47Z",
-          "stargazers_count": 4973,
+          "updated_at": "2026-12-17T06:11:23Z",
+          "stargazers_count": 4974,
           "forks_count": 1250,
           "open_issues_count": 54,
           "license": {
@@ -292,7 +292,7 @@
       ]
     },
     "Next.js starter template auth dashboard": {
-      "fetched_at": "2026-12-17T05:47:35+00:00",
+      "fetched_at": "2026-12-18T05:16:41+00:00",
       "items": [
         {
           "id": 713376647,
@@ -316,9 +316,9 @@
             "tailwindcss"
           ],
           "pushed_at": "2026-12-08T22:49:21Z",
-          "updated_at": "2026-12-17T04:12:18Z",
-          "stargazers_count": 7392,
-          "forks_count": 1645,
+          "updated_at": "2026-12-17T23:21:08Z",
+          "stargazers_count": 7394,
+          "forks_count": 1646,
           "open_issues_count": 5,
           "license": {
             "spdx_id": "MIT"
@@ -516,7 +516,7 @@
       ]
     },
     "React admin dashboard starter": {
-      "fetched_at": "2026-12-17T05:47:35+00:00",
+      "fetched_at": "2026-12-18T05:16:41+00:00",
       "items": [
         {
           "id": 29675948,
@@ -714,7 +714,7 @@
           "pushed_at": "2023-01-28T01:23:08Z",
           "updated_at": "2026-03-10T01:40:30Z",
           "stargazers_count": 61,
-          "forks_count": 10,
+          "forks_count": 11,
           "open_issues_count": 0,
           "license": {
             "spdx_id": "MIT"
@@ -749,7 +749,7 @@
       ]
     },
     "FastAPI starter": {
-      "fetched_at": "2026-12-17T05:47:35+00:00",
+      "fetched_at": "2026-12-18T05:16:41+00:00",
       "items": [
         {
           "id": 748370589,
@@ -973,7 +973,7 @@
       ]
     },
     "FastAPI boilerplate": {
-      "fetched_at": "2026-12-17T05:47:35+00:00",
+      "fetched_at": "2026-12-18T05:16:41+00:00",
       "items": [
         {
           "id": 249049296,
@@ -1035,7 +1035,7 @@
           "pushed_at": "2026-11-29T08:56:13Z",
           "updated_at": "2026-12-17T01:30:06Z",
           "stargazers_count": 2126,
-          "forks_count": 324,
+          "forks_count": 325,
           "open_issues_count": 3,
           "license": {
             "spdx_id": "MIT"
@@ -1092,8 +1092,8 @@
             "sqlalchemy-async"
           ],
           "pushed_at": "2026-05-08T13:32:41Z",
-          "updated_at": "2026-12-09T03:26:35Z",
-          "stargazers_count": 1496,
+          "updated_at": "2026-12-17T09:46:23Z",
+          "stargazers_count": 1497,
           "forks_count": 212,
           "open_issues_count": 19,
           "license": {
@@ -1132,7 +1132,7 @@
           "pushed_at": "2025-08-25T15:58:56Z",
           "updated_at": "2026-12-17T01:04:24Z",
           "stargazers_count": 712,
-          "forks_count": 74,
+          "forks_count": 75,
           "open_issues_count": 2,
           "license": {
             "spdx_id": "MIT"
@@ -1221,7 +1221,7 @@
       ]
     },
     "FastAPI SaaS template": {
-      "fetched_at": "2026-12-17T05:47:35+00:00",
+      "fetched_at": "2026-12-18T05:16:41+00:00",
       "items": [
         {
           "id": 366633671,
@@ -1444,7 +1444,7 @@
       ]
     },
     "PostgreSQL ORM starter": {
-      "fetched_at": "2026-12-17T05:47:35+00:00",
+      "fetched_at": "2026-12-18T05:16:41+00:00",
       "items": [
         {
           "id": 846384296,
@@ -1477,7 +1477,7 @@
             "viteplus"
           ],
           "pushed_at": "2026-12-16T10:04:01Z",
-          "updated_at": "2026-12-14T21:58:23Z",
+          "updated_at": "2026-12-17T11:16:15Z",
           "stargazers_count": 1412,
           "forks_count": 90,
           "open_issues_count": 7,
@@ -1549,8 +1549,8 @@
           "disabled": false,
           "topics": [],
           "pushed_at": "2026-02-16T10:14:28Z",
-          "updated_at": "2026-12-12T04:49:57Z",
-          "stargazers_count": 128,
+          "updated_at": "2026-12-17T09:56:28Z",
+          "stargazers_count": 127,
           "forks_count": 24,
           "open_issues_count": 1,
           "license": {
@@ -1681,7 +1681,7 @@
       ]
     },
     "Prisma starter": {
-      "fetched_at": "2026-12-17T05:47:35+00:00",
+      "fetched_at": "2026-12-18T05:16:41+00:00",
       "items": [
         {
           "id": 69668139,
@@ -1817,11 +1817,11 @@
             "vitest",
             "web"
           ],
-          "pushed_at": "2026-12-07T10:54:46Z",
+          "pushed_at": "2026-12-17T14:45:21Z",
           "updated_at": "2026-12-17T05:18:00Z",
           "stargazers_count": 1755,
           "forks_count": 171,
-          "open_issues_count": 34,
+          "open_issues_count": 35,
           "license": {
             "spdx_id": "MIT"
           }
@@ -1895,8 +1895,8 @@
             "zod"
           ],
           "pushed_at": "2026-09-12T20:48:49Z",
-          "updated_at": "2026-12-16T03:17:02Z",
-          "stargazers_count": 1318,
+          "updated_at": "2026-12-17T09:56:26Z",
+          "stargazers_count": 1317,
           "forks_count": 135,
           "open_issues_count": 17,
           "license": {
@@ -1917,7 +1917,7 @@
             "trpc",
             "typescript"
           ],
-          "pushed_at": "2026-12-13T23:16:13Z",
+          "pushed_at": "2026-12-17T23:22:20Z",
           "updated_at": "2026-12-10T23:30:56Z",
           "stargazers_count": 787,
           "forks_count": 108,
@@ -1947,7 +1947,7 @@
       ]
     },
     "SQLModel starter": {
-      "fetched_at": "2026-12-17T05:47:35+00:00",
+      "fetched_at": "2026-12-18T05:16:41+00:00",
       "items": [
         {
           "id": 435674776,
@@ -2194,7 +2194,7 @@
       ]
     },
     "NextAuth starter": {
-      "fetched_at": "2026-12-17T05:47:35+00:00",
+      "fetched_at": "2026-12-18T05:16:41+00:00",
       "items": [
         {
           "id": 471590862,
@@ -2398,7 +2398,7 @@
       ]
     },
     "better-auth starter": {
-      "fetched_at": "2026-12-17T05:47:35+00:00",
+      "fetched_at": "2026-12-18T05:16:41+00:00",
       "items": [
         {
           "id": 18840003,
@@ -2431,9 +2431,9 @@
             "vite"
           ],
           "pushed_at": "2026-11-09T04:14:46Z",
-          "updated_at": "2026-12-17T01:14:38Z",
-          "stargazers_count": 23747,
-          "forks_count": 4191,
+          "updated_at": "2026-12-17T20:28:45Z",
+          "stargazers_count": 23748,
+          "forks_count": 4193,
           "open_issues_count": 15,
           "license": {
             "spdx_id": "MIT"
@@ -2463,7 +2463,7 @@
           "pushed_at": "2026-12-17T02:51:48Z",
           "updated_at": "2026-12-17T00:20:07Z",
           "stargazers_count": 6110,
-          "forks_count": 591,
+          "forks_count": 593,
           "open_issues_count": 66,
           "license": {
             "spdx_id": "MIT"
@@ -2535,11 +2535,11 @@
             "vitest",
             "web"
           ],
-          "pushed_at": "2026-12-07T10:54:46Z",
+          "pushed_at": "2026-12-17T14:45:21Z",
           "updated_at": "2026-12-17T05:18:00Z",
           "stargazers_count": 1755,
           "forks_count": 171,
-          "open_issues_count": 34,
+          "open_issues_count": 35,
           "license": {
             "spdx_id": "MIT"
           }
@@ -2614,7 +2614,7 @@
             "viteplus"
           ],
           "pushed_at": "2026-12-16T10:04:01Z",
-          "updated_at": "2026-12-14T21:58:23Z",
+          "updated_at": "2026-12-17T11:16:15Z",
           "stargazers_count": 1412,
           "forks_count": 90,
           "open_issues_count": 7,
@@ -2694,7 +2694,7 @@
       ]
     },
     "FastAPI auth starter": {
-      "fetched_at": "2026-12-17T05:47:35+00:00",
+      "fetched_at": "2026-12-18T05:16:41+00:00",
       "items": [
         {
           "id": 728391973,
@@ -2948,7 +2948,7 @@
       ]
     },
     "S3 upload starter": {
-      "fetched_at": "2026-12-17T05:47:35+00:00",
+      "fetched_at": "2026-12-18T05:16:41+00:00",
       "items": [
         {
           "id": 367791811,
@@ -3019,7 +3019,7 @@
           "archived": false,
           "disabled": false,
           "topics": [],
-          "pushed_at": "2026-12-10T08:23:51Z",
+          "pushed_at": "2026-12-17T08:23:44Z",
           "updated_at": "2026-11-03T10:45:00Z",
           "stargazers_count": 6,
           "forks_count": 0,
@@ -3140,7 +3140,7 @@
       ]
     },
     "uploadthing starter": {
-      "fetched_at": "2026-12-17T05:47:35+00:00",
+      "fetched_at": "2026-12-18T05:16:41+00:00",
       "items": [
         {
           "id": 644861240,
@@ -3173,8 +3173,8 @@
             "zod"
           ],
           "pushed_at": "2026-09-12T20:48:49Z",
-          "updated_at": "2026-12-16T03:17:02Z",
-          "stargazers_count": 1318,
+          "updated_at": "2026-12-17T09:56:26Z",
+          "stargazers_count": 1317,
           "forks_count": 135,
           "open_issues_count": 17,
           "license": {
@@ -3337,7 +3337,7 @@
       ]
     },
     "FastAPI file upload storage": {
-      "fetched_at": "2026-12-17T05:47:35+00:00",
+      "fetched_at": "2026-12-18T05:16:41+00:00",
       "items": [
         {
           "id": 603464731,
@@ -3559,7 +3559,7 @@
             "s3",
             "storage-service"
           ],
-          "pushed_at": "2026-12-16T07:51:41Z",
+          "pushed_at": "2026-12-17T09:42:21Z",
           "updated_at": "2026-09-27T08:04:55Z",
           "stargazers_count": 2,
           "forks_count": 0,
@@ -3571,7 +3571,7 @@
       ]
     },
     "Celery starter": {
-      "fetched_at": "2026-12-17T05:47:35+00:00",
+      "fetched_at": "2026-12-18T05:16:41+00:00",
       "items": [
         {
           "id": 624241774,
@@ -3802,7 +3802,7 @@
       ]
     },
     "RQ starter": {
-      "fetched_at": "2026-12-17T05:47:35+00:00",
+      "fetched_at": "2026-12-18T05:16:41+00:00",
       "items": [
         {
           "id": 551791550,
@@ -3994,7 +3994,7 @@
       ]
     },
     "BullMQ starter": {
-      "fetched_at": "2026-12-17T05:47:35+00:00",
+      "fetched_at": "2026-12-18T05:16:41+00:00",
       "items": [
         {
           "id": 797391133,
@@ -4183,7 +4183,7 @@
           "archived": false,
           "disabled": false,
           "topics": [],
-          "pushed_at": "2026-12-10T08:23:51Z",
+          "pushed_at": "2026-12-17T08:23:44Z",
           "updated_at": "2026-11-03T10:45:00Z",
           "stargazers_count": 6,
           "forks_count": 0,
@@ -4234,7 +4234,7 @@
       ]
     },
     "OpenAI SDK starter": {
-      "fetched_at": "2026-12-17T05:47:35+00:00",
+      "fetched_at": "2026-12-18T05:16:41+00:00",
       "items": [
         {
           "id": 1070467968,
@@ -4252,8 +4252,8 @@
             "typescript"
           ],
           "pushed_at": "2026-08-01T01:12:25Z",
-          "updated_at": "2026-12-16T18:29:20Z",
-          "stargazers_count": 677,
+          "updated_at": "2026-12-17T16:10:52Z",
+          "stargazers_count": 678,
           "forks_count": 305,
           "open_issues_count": 17,
           "license": {
@@ -4305,7 +4305,7 @@
           "archived": false,
           "disabled": false,
           "topics": [],
-          "pushed_at": "2026-12-16T22:08:30Z",
+          "pushed_at": "2026-12-17T22:05:42Z",
           "updated_at": "2026-11-13T13:34:26Z",
           "stargazers_count": 32,
           "forks_count": 18,
@@ -4341,7 +4341,7 @@
           "archived": false,
           "disabled": false,
           "topics": [],
-          "pushed_at": "2026-12-16T19:08:34Z",
+          "pushed_at": "2026-12-17T18:48:02Z",
           "updated_at": "2026-12-08T11:50:27Z",
           "stargazers_count": 23,
           "forks_count": 15,
@@ -4389,7 +4389,7 @@
       ]
     },
     "LangChain starter": {
-      "fetched_at": "2026-12-17T05:47:35+00:00",
+      "fetched_at": "2026-12-18T05:16:41+00:00",
       "items": [
         {
           "id": 672095858,
@@ -4403,7 +4403,7 @@
           "pushed_at": "2026-12-07T09:48:28Z",
           "updated_at": "2026-12-16T23:29:08Z",
           "stargazers_count": 2553,
-          "forks_count": 569,
+          "forks_count": 570,
           "open_issues_count": 35,
           "license": {
             "spdx_id": "MIT"
@@ -4587,7 +4587,7 @@
       ]
     },
     "FastAPI OpenAI template": {
-      "fetched_at": "2026-12-17T05:47:35+00:00",
+      "fetched_at": "2026-12-18T05:16:41+00:00",
       "items": [
         {
           "id": 748370589,
@@ -4654,7 +4654,7 @@
           "pushed_at": "2025-08-25T15:58:56Z",
           "updated_at": "2026-12-17T01:04:24Z",
           "stargazers_count": 712,
-          "forks_count": 74,
+          "forks_count": 75,
           "open_issues_count": 2,
           "license": {
             "spdx_id": "MIT"
@@ -4678,11 +4678,11 @@
             "python",
             "ubuntu"
           ],
-          "pushed_at": "2026-12-16T08:41:07Z",
+          "pushed_at": "2026-12-18T02:50:40Z",
           "updated_at": "2026-12-14T09:26:08Z",
           "stargazers_count": 119,
           "forks_count": 12,
-          "open_issues_count": 3,
+          "open_issues_count": 5,
           "license": {
             "spdx_id": "MIT"
           }
